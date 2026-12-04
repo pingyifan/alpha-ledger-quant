@@ -6,41 +6,41 @@ P(open-to-close return beats the day's median) from what is known at the 9:30 op
 
 | year | rows | AUC (vs median) | AUC (abs) | top-3 long / short hit | top-5 long hit / bps | bottom-5 short hit / bps | D10−D1 bps/day |
 |---|---|---|---|---|---|---|---|
-| 2021 | 215,547 | 0.538 | 0.530 | 0.597 / 0.598 | 0.587 / 32.3 | 0.589 / 44.8 | 38.4 |
-| 2022 | 217,780 | 0.523 | 0.526 | 0.542 / 0.554 | 0.543 / 5.1 | 0.543 / 17.5 | 13.3 |
-| 2023 | 218,648 | 0.524 | 0.516 | 0.599 / 0.537 | 0.590 / 19.5 | 0.530 / 7.4 | 14.4 |
-| 2024 | 223,519 | 0.531 | 0.528 | 0.612 / 0.568 | 0.593 / 27.2 | 0.561 / 15.3 | 17.9 |
-| 2025 | 223,402 | 0.531 | 0.523 | 0.588 / 0.563 | 0.583 / 34.2 | 0.570 / 26.1 | 18.2 |
-| 2026 | 208,196 | 0.521 | 0.517 | 0.566 / 0.575 | 0.570 / 23.2 | 0.562 / 23.9 | 14.4 |
+| 2021 | 215,295 | 0.537 | 0.529 | 0.591 / 0.597 | 0.600 / 35.3 | 0.590 / 45.0 | 35.7 |
+| 2022 | 217,529 | 0.523 | 0.525 | 0.544 / 0.560 | 0.539 / 1.7 | 0.549 / 15.3 | 17.1 |
+| 2023 | 218,398 | 0.524 | 0.518 | 0.564 / 0.533 | 0.578 / 17.2 | 0.546 / 13.8 | 15.9 |
+| 2024 | 223,267 | 0.531 | 0.528 | 0.614 / 0.533 | 0.586 / 29.9 | 0.545 / 6.3 | 17.3 |
+| 2025 | 223,152 | 0.532 | 0.522 | 0.600 / 0.591 | 0.592 / 38.0 | 0.595 / 36.6 | 19.3 |
+| 2026 | 207,964 | 0.522 | 0.518 | 0.573 / 0.565 | 0.580 / 20.8 | 0.565 / 22.9 | 15.3 |
 
 ## Pooled out-of-sample
 
-- p0.55: {'coverage': 0.0511, 'n': 66803, 'hit_rate': 0.5493, 'mean_bps': 21.3, 'longs': 36311, 'shorts': 30492}
-- p0.57: {'coverage': 0.0093, 'n': 12134, 'hit_rate': 0.5683, 'mean_bps': 35.0, 'longs': 6415, 'shorts': 5719}
-- p0.60: {'coverage': 0.0009, 'n': 1159, 'hit_rate': 0.623, 'mean_bps': 63.1, 'longs': 640, 'shorts': 519}
-- p0.63: {'coverage': 0.0001, 'n': 74, 'hit_rate': 0.7703, 'mean_bps': 234.1, 'longs': 48, 'shorts': 26}
-- top3: {'k': 3, 'days': 1487, 'long_hit_rate': 0.5842, 'short_hit_rate': 0.5656, 'long_bps': 26.3, 'short_bps': 26.3, 'ls_bps': 26.3}
-- topk: {'k': 5, 'days': 1487, 'long_hit_rate': 0.5778, 'short_hit_rate': 0.559, 'long_bps': 23.6, 'short_bps': 22.5, 'ls_bps': 23.0}
-- top10: {'k': 10, 'days': 1487, 'long_hit_rate': 0.5639, 'short_hit_rate': 0.5528, 'long_bps': 18.5, 'short_bps': 19.6, 'ls_bps': 19.0}
-- decile_spread_bps: 19.4
-- auc_rel: 0.5282
-- base_up_rate: 0.5045
-- accuracy_at_half: 0.5167
-- auc: 0.5237
+- p0.55: {'coverage': 0.0622, 'n': 81190, 'hit_rate': 0.5427, 'mean_bps': 17.7, 'longs': 44027, 'shorts': 37163}
+- p0.57: {'coverage': 0.0118, 'n': 15427, 'hit_rate': 0.5639, 'mean_bps': 31.8, 'longs': 8044, 'shorts': 7383}
+- p0.60: {'coverage': 0.0013, 'n': 1669, 'hit_rate': 0.6046, 'mean_bps': 50.8, 'longs': 793, 'shorts': 876}
+- p0.63: {'coverage': 0.0001, 'n': 134, 'hit_rate': 0.709, 'mean_bps': 176.2, 'longs': 81, 'shorts': 53}
+- top3: {'k': 3, 'days': 1487, 'long_hit_rate': 0.5813, 'short_hit_rate': 0.5631, 'long_bps': 26.0, 'short_bps': 22.8, 'ls_bps': 24.4}
+- topk: {'k': 5, 'days': 1487, 'long_hit_rate': 0.5792, 'short_hit_rate': 0.5649, 'long_bps': 23.9, 'short_bps': 23.3, 'ls_bps': 23.6}
+- top10: {'k': 10, 'days': 1487, 'long_hit_rate': 0.566, 'short_hit_rate': 0.5496, 'long_bps': 20.1, 'short_bps': 16.4, 'ls_bps': 18.2}
+- decile_spread_bps: 20.1
+- auc_rel: 0.5286
+- base_up_rate: 0.5046
+- accuracy_at_half: 0.5169
+- auc: 0.5235
 
 ## Calibration (out of sample): predicted P(up) bin -> observed up rate
 
 | bin | n | mean p | up rate |
 |---|---|---|---|
-| 0.00–0.40 | 519 | 0.389 | 0.418 |
-| 0.40–0.45 | 29,973 | 0.439 | 0.466 |
-| 0.45–0.48 | 288,091 | 0.469 | 0.480 |
-| 0.48–0.50 | 377,849 | 0.490 | 0.497 |
-| 0.50–0.52 | 337,515 | 0.509 | 0.512 |
-| 0.52–0.55 | 236,834 | 0.532 | 0.531 |
-| 0.55–0.60 | 35,671 | 0.561 | 0.559 |
-| 0.60–1.00 | 640 | 0.612 | 0.656 |
+| 0.00–0.40 | 876 | 0.388 | 0.429 |
+| 0.40–0.45 | 36,287 | 0.439 | 0.471 |
+| 0.45–0.48 | 292,892 | 0.469 | 0.481 |
+| 0.48–0.50 | 368,389 | 0.490 | 0.496 |
+| 0.50–0.52 | 325,835 | 0.509 | 0.513 |
+| 0.52–0.55 | 237,299 | 0.532 | 0.532 |
+| 0.55–0.60 | 43,234 | 0.561 | 0.552 |
+| 0.60–1.00 | 793 | 0.613 | 0.642 |
 
 Gate: pooled walk-forward top-5 long hit rate >= 0.55 AND top-5 short hit rate >= 0.53 AND long-short >= +10 bps/day before costs, and the latest test year's top-5 long >= 0.53 → **PASS**
 
-Top features by gain: gap_idio (26920), sector_gap_med (26037), gap_z (16411), mkt_gap_med (15168), sector_id (12550), spy_gap (10894), spy_mom5 (10746), gap (9531)
+Top features by gain: sector_gap_med (28318), gap_idio (27392), mkt_gap_med (17589), gap_z (16710), sector_id (15245), spy_gap (12774), spy_cc_prev (11727), spy_mom5 (11314)

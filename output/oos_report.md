@@ -6,11 +6,11 @@ Validation year; the model never trained on these sessions. Window 2025-12-02 to
 
 | Metric | Value |
 |---|---|
-| IC (mean daily Pearson) | -0.0086 |
-| ICIR | -0.081 |
-| Rank IC | -0.0029 |
-| Rank ICIR | -0.037 |
-| Days with IC > 0 | 47.2% |
+| IC (mean daily Pearson) | -0.0022 |
+| ICIR | -0.019 |
+| Rank IC | 0.0018 |
+| Rank ICIR | 0.014 |
+| Days with IC > 0 | 49.2% |
 
 For scale: Qlib's LightGBM/Alpha158 benchmark on CSI300 reports IC 0.045 and Rank IC 0.047 (next-day close-to-close).
 
@@ -18,20 +18,20 @@ For scale: Qlib's LightGBM/Alpha158 benchmark on CSI300 reports IC 0.045 and Ran
 
 | Basket | Hit rate |
 |---|---|
-| Top-5 longs, share with a positive horizon return | 51.0% |
-| Bottom-5 shorts, share with a negative horizon return | 50.3% |
-| Top decile longs | 49.4% |
-| Bottom decile shorts | 49.9% |
+| Top-5 longs, share with a positive horizon return | 48.7% |
+| Bottom-5 shorts, share with a negative horizon return | 49.4% |
+| Top decile longs | 49.5% |
+| Bottom decile shorts | 50.6% |
 | Base rate: all tradable names with a positive horizon return | 49.4% |
 
 ## Horizon-return simulations, net of costs (per $1 of gross exposure)
 
 | Simulation | Days | Mean/day (bps) | Annualized | Sharpe | Hit days | Max DD | t |
 |---|---|---|---|---|---|---|---|
-| decile_long_short | 252 | -6.2 | -14.4% | -2.62 | 43.2% | -17.1% | -2.62 |
-| decile_long_only | 252 | -5.4 | -12.8% | -0.749 | 44.4% | -29.4% | -0.75 |
-| top5_long_only | 252 | +15.1 | +46.4% | 1.003 | 54.0% | -26.2% | 1.0 |
-| top5_long_bottom5_short | 252 | -4.5 | -10.6% | -0.531 | 48.4% | -24.7% | -0.53 |
+| decile_long_short | 252 | -3.9 | -9.3% | -1.366 | 43.6% | -14.5% | -1.37 |
+| decile_long_only | 252 | -4.3 | -10.2% | -0.52 | 50.0% | -33.5% | -0.52 |
+| top5_long_only | 252 | -6.6 | -15.4% | -0.452 | 52.4% | -43.8% | -0.45 |
+| top5_long_bottom5_short | 252 | -20.0 | -39.7% | -2.602 | 44.8% | -41.4% | -2.6 |
 | universe_equal_weight_long | 252 | -4.3 | -10.2% | -0.941 | 43.6% | -19.3% | -0.94 |
 | spy_same_horizon | 252 | -6.0 | -14.0% | -1.319 | 49.2% | -20.8% | -1.32 |
 
@@ -39,26 +39,26 @@ For scale: Qlib's LightGBM/Alpha158 benchmark on CSI300 reports IC 0.045 and Ran
 
 TopkDropout topk=30 n_drop=3, deal at close, 5+5 bps, benchmark SPY
 
-- Annualized excess return vs SPY: +10.0%
-- Information ratio: 0.497
-- Max drawdown (excess): -23.4%
+- Annualized excess return vs SPY: +23.9%
+- Information ratio: 1.066
+- Max drawdown (excess): -19.1%
 
 ## Monthly decile long-short, net
 
 | Month | Return |
 |---|---|
-| 2025-12 | -1.78% |
-| 2026-01 | -0.02% |
-| 2026-02 | +1.34% |
-| 2026-03 | +0.70% |
-| 2026-04 | -2.39% |
-| 2026-05 | -2.67% |
-| 2026-06 | -1.93% |
-| 2026-07 | -1.60% |
-| 2026-08 | -1.72% |
-| 2026-09 | -2.70% |
-| 2026-10 | -0.57% |
-| 2026-11 | -2.41% |
-| 2026-12 | +0.28% |
+| 2025-12 | -1.40% |
+| 2026-01 | -0.53% |
+| 2026-02 | +0.87% |
+| 2026-03 | +2.74% |
+| 2026-04 | -0.42% |
+| 2026-05 | +1.25% |
+| 2026-06 | -1.81% |
+| 2026-07 | -1.13% |
+| 2026-08 | -2.66% |
+| 2026-09 | -0.83% |
+| 2026-10 | -1.60% |
+| 2026-11 | -4.71% |
+| 2026-12 | +0.41% |
 
 _Research output, not investment advice. Survivorship: the universe is current index membership._
