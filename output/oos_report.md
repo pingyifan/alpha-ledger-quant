@@ -1,16 +1,16 @@
 # Out-of-sample report: model `oc` (next session open-to-close (the ledger's day-trade rule))
 
-Validation year; the model never trained on these sessions. Window 2025-12-02 to 2026-12-02, 252 sessions. Target = next session open-to-close (the ledger's day-trade rule) return. Costs = 4 bps round trip, the same as the ledger's simulated fund.
+Validation year; the model never trained on these sessions. Window 2025-12-03 to 2026-12-03, 252 sessions. Target = next session open-to-close (the ledger's day-trade rule) return. Costs = 4 bps round trip, the same as the ledger's simulated fund.
 
 ## Signal quality
 
 | Metric | Value |
 |---|---|
-| IC (mean daily Pearson) | -0.0022 |
-| ICIR | -0.019 |
-| Rank IC | 0.0018 |
-| Rank ICIR | 0.014 |
-| Days with IC > 0 | 49.2% |
+| IC (mean daily Pearson) | -0.0035 |
+| ICIR | -0.030 |
+| Rank IC | 0.0014 |
+| Rank ICIR | 0.011 |
+| Days with IC > 0 | 49.6% |
 
 For scale: Qlib's LightGBM/Alpha158 benchmark on CSI300 reports IC 0.045 and Rank IC 0.047 (next-day close-to-close).
 
@@ -19,46 +19,46 @@ For scale: Qlib's LightGBM/Alpha158 benchmark on CSI300 reports IC 0.045 and Ran
 | Basket | Hit rate |
 |---|---|
 | Top-5 longs, share with a positive horizon return | 48.7% |
-| Bottom-5 shorts, share with a negative horizon return | 49.4% |
-| Top decile longs | 49.5% |
-| Bottom decile shorts | 50.6% |
-| Base rate: all tradable names with a positive horizon return | 49.4% |
+| Bottom-5 shorts, share with a negative horizon return | 48.4% |
+| Top decile longs | 49.3% |
+| Bottom decile shorts | 50.5% |
+| Base rate: all tradable names with a positive horizon return | 49.2% |
 
 ## Horizon-return simulations, net of costs (per $1 of gross exposure)
 
 | Simulation | Days | Mean/day (bps) | Annualized | Sharpe | Hit days | Max DD | t |
 |---|---|---|---|---|---|---|---|
-| decile_long_short | 252 | -3.9 | -9.3% | -1.366 | 43.6% | -14.5% | -1.37 |
-| decile_long_only | 252 | -4.3 | -10.2% | -0.52 | 50.0% | -33.5% | -0.52 |
-| top5_long_only | 252 | -6.6 | -15.4% | -0.452 | 52.4% | -43.8% | -0.45 |
-| top5_long_bottom5_short | 252 | -20.0 | -39.7% | -2.602 | 44.8% | -41.4% | -2.6 |
-| universe_equal_weight_long | 252 | -4.3 | -10.2% | -0.941 | 43.6% | -19.3% | -0.94 |
-| spy_same_horizon | 252 | -6.0 | -14.0% | -1.319 | 49.2% | -20.8% | -1.32 |
+| decile_long_short | 252 | -3.3 | -8.0% | -1.18 | 45.2% | -13.8% | -1.18 |
+| decile_long_only | 252 | -4.3 | -10.3% | -0.535 | 48.0% | -32.5% | -0.53 |
+| top5_long_only | 252 | -18.4 | -37.2% | -1.336 | 50.0% | -54.9% | -1.34 |
+| top5_long_bottom5_short | 252 | -26.7 | -49.1% | -3.418 | 41.7% | -50.7% | -3.42 |
+| universe_equal_weight_long | 252 | -4.8 | -11.3% | -1.047 | 43.2% | -19.4% | -1.05 |
+| spy_same_horizon | 252 | -6.5 | -15.1% | -1.431 | 48.8% | -20.8% | -1.43 |
 
 ## Reference: Qlib TopkDropout portfolio backtest (long only, close-to-close)
 
 TopkDropout topk=30 n_drop=3, deal at close, 5+5 bps, benchmark SPY
 
-- Annualized excess return vs SPY: +23.9%
-- Information ratio: 1.066
-- Max drawdown (excess): -19.1%
+- Annualized excess return vs SPY: +16.8%
+- Information ratio: 0.787
+- Max drawdown (excess): -19.7%
 
 ## Monthly decile long-short, net
 
 | Month | Return |
 |---|---|
-| 2025-12 | -1.40% |
-| 2026-01 | -0.53% |
-| 2026-02 | +0.87% |
-| 2026-03 | +2.74% |
-| 2026-04 | -0.42% |
-| 2026-05 | +1.25% |
-| 2026-06 | -1.81% |
-| 2026-07 | -1.13% |
-| 2026-08 | -2.66% |
-| 2026-09 | -0.83% |
-| 2026-10 | -1.60% |
-| 2026-11 | -4.71% |
-| 2026-12 | +0.41% |
+| 2025-12 | -1.98% |
+| 2026-01 | -0.62% |
+| 2026-02 | +1.19% |
+| 2026-03 | +3.30% |
+| 2026-04 | -0.47% |
+| 2026-05 | +1.47% |
+| 2026-06 | -1.55% |
+| 2026-07 | -0.50% |
+| 2026-08 | -2.49% |
+| 2026-09 | -1.26% |
+| 2026-10 | -2.24% |
+| 2026-11 | -3.56% |
+| 2026-12 | +0.31% |
 
 _Research output, not investment advice. Survivorship: the universe is current index membership._
