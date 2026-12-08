@@ -20,7 +20,6 @@ ADSK,Autodesk,Information Technology,SP500
 AEE,Ameren,Utilities,SP500
 AEIS,Advanced Energy,Information Technology,SP400
 AEP,American Electric Power,Utilities,SP500
-AES,AES Corporation,Utilities,SP500
 AFG,American Financial Group,Financials,SP400
 AFL,Aflac,Financials,SP500
 AGCO,AGCO,Industrials,SP400
@@ -72,7 +71,7 @@ ARMK,Aramark,Consumer Discretionary,SP400
 ARW,Arrow Electronics,Information Technology,SP400
 ARWR,Arrowhead Pharmaceuticals,Health Care,SP400
 ASB,Associated Bank,Financials,SP400
-ASH,Ashland Global,Materials,SP400
+ASH,Ashland Inc.[2],Materials,SP400
 ATI,ATI Inc.,Industrials,SP400
 ATO,Atmos Energy,Utilities,SP500
 ATR,AptarGroup,Materials,SP400
@@ -86,7 +85,7 @@ AWK,American Water Works,Utilities,SP500
 AXON,Axon Enterprise,Industrials,SP500
 AXP,American Express,Financials,SP500
 AXTA,Axalta,Materials,SP400
-AYI,Acuity Brands,Industrials,SP400
+AYI,Acuity Inc.[3],Industrials,SP400
 AZO,AutoZone,Consumer Discretionary,SP500
 BA,Boeing,Industrials,SP500
 BAC,Bank of America,Financials,SP500
@@ -529,7 +528,7 @@ META,Meta Platforms,Communication Services,SP500
 MGM,MGM Resorts,Consumer Discretionary,SP500
 MIDD,Middleby,Industrials,SP400
 MKC,McCormick & Company,Consumer Staples,SP500
-MKSI,MKS Instruments,Information Technology,SP400
+MKSI,MKS Inc.[18],Information Technology,SP400
 MLI,Mueller Industries,Industrials,SP400
 MLM,Martin Marietta Materials,Materials,SP500
 MMM,3M,Industrials,SP500
@@ -626,6 +625,7 @@ P,Everpure,Information Technology,SP500
 PAG,Penske Automotive Group,Consumer Discretionary,SP400
 PANW,Palo Alto Networks,Information Technology,SP500
 PATH,UiPath,Information Technology,SP400
+PAYC,"Paycom Software, Inc.",Industrials,SP400
 PAYX,Paychex,Industrials,SP500
 PB,Prosperity Bancshares,Financials,SP400
 PBF,PBF Energy,Energy,SP400
@@ -687,7 +687,9 @@ RGA,Reinsurance Group of America,Financials,SP400
 RGEN,Repligen,Health Care,SP400
 RGLD,Royal Gold,Materials,SP400
 RH,RH,Consumer Discretionary,SP400
+RIG,Transocean Ltd.,Energy,SP400
 RJF,Raymond James Financial,Financials,SP500
+RKT,Rocket Companies,Financials,SP500
 RL,Ralph Lauren Corporation,Consumer Discretionary,SP500
 RLI,RLI Corp.,Financials,SP400
 RMBS,Rambus,Information Technology,SP400
@@ -734,7 +736,7 @@ SLM,SLM Corp,Financials,SP400
 SMCI,Supermicro,Information Technology,SP500
 SMG,Scotts Miracle-Gro Company,Materials,SP400
 SMTC,Semtech,Information Technology,SP400
-SN,SharkNinja,Consumer Discretionary,SP400
+SN,SharkNinja,Consumer Discretionary,SP500
 SNA,Snap-on,Industrials,SP500
 SNDK,Sandisk,Information Technology,SP500
 SNPS,Synopsys,Information Technology,SP500
@@ -769,10 +771,8 @@ SYK,Stryker Corporation,Health Care,SP500
 SYNA,Synaptics,Information Technology,SP400
 SYY,Sysco,Consumer Staples,SP500
 T,AT&T,Communication Services,SP500
-TCBI,Texas Capital Bancshares,Financials,SP400
 TDG,TransDigm Group,Industrials,SP500
 TDY,Teledyne Technologies,Information Technology,SP500
-TECH,Bio-Techne,Health Care,SP500
 TEL,TE Connectivity,Information Technology,SP500
 TER,Teradyne,Information Technology,SP500
 TEX,Terex,Industrials,SP400
@@ -831,7 +831,6 @@ USB,U.S. Bancorp,Financials,SP500
 USFD,US Foods,Consumer Staples,SP400
 UTHR,United Therapeutics,Health Care,SP400
 V,Visa Inc.,Financials,SP500
-VAL,Valaris,Energy,SP400
 VC,Visteon,Consumer Discretionary,SP400
 VEEV,Veeva Systems,Health Care,SP500
 VFC,VF Corporation,Consumer Discretionary,SP400
