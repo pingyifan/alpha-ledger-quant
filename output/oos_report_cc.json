@@ -1,107 +1,107 @@
 {
-  "generated_at": "2026-12-09T07:46:53+00:00",
+  "generated_at": "2026-12-10T11:22:29+00:00",
   "window": {
-    "start": "2025-12-04",
-    "end": "2026-12-04",
+    "start": "2025-12-05",
+    "end": "2026-12-07",
     "sessions": 252
   },
   "cost_round_trip": 0.0004,
   "signal": {
-    "ic_mean": 0.02246,
-    "icir": 0.1006,
-    "rank_ic_mean": 0.01776,
-    "rank_icir": 0.0919,
-    "ic_positive_days": 0.5794
+    "ic_mean": 0.02361,
+    "icir": 0.1039,
+    "rank_ic_mean": 0.01646,
+    "rank_icir": 0.0844,
+    "ic_positive_days": 0.5714
   },
   "name_day_hit_rates": {
-    "top5_long_hit_rate": 0.5151,
-    "bottom5_short_hit_rate": 0.4976,
-    "top_decile_long_hit_rate": 0.506,
-    "bottom_decile_short_hit_rate": 0.4938,
-    "universe_up_share": 0.5055
+    "top5_long_hit_rate": 0.5119,
+    "bottom5_short_hit_rate": 0.4881,
+    "top_decile_long_hit_rate": 0.51,
+    "bottom_decile_short_hit_rate": 0.4913,
+    "universe_up_share": 0.5063
   },
   "simulations_net_of_costs": {
     "decile_long_short": {
       "days": 252,
-      "mean_daily_bps": 0.04,
-      "annualized_return": 0.0009,
-      "sharpe": 0.005,
-      "hit_rate_days": 0.5119,
-      "max_drawdown": -0.1589,
-      "t_stat": 0.01,
-      "total_return": -0.0136
+      "mean_daily_bps": 1.17,
+      "annualized_return": 0.03,
+      "sharpe": 0.168,
+      "hit_rate_days": 0.5317,
+      "max_drawdown": -0.1574,
+      "t_stat": 0.17,
+      "total_return": 0.0143
     },
     "decile_long_only": {
       "days": 252,
-      "mean_daily_bps": 7.59,
-      "annualized_return": 0.2107,
-      "sharpe": 0.56,
-      "hit_rate_days": 0.5397,
-      "max_drawdown": -0.2738,
-      "t_stat": 0.56,
-      "total_return": 0.1424
+      "mean_daily_bps": 9.77,
+      "annualized_return": 0.279,
+      "sharpe": 0.708,
+      "hit_rate_days": 0.5437,
+      "max_drawdown": -0.2876,
+      "t_stat": 0.71,
+      "total_return": 0.2042
     },
     "top5_long_only": {
       "days": 252,
-      "mean_daily_bps": 29.93,
-      "annualized_return": 1.1238,
-      "sharpe": 1.246,
-      "hit_rate_days": 0.5278,
-      "max_drawdown": -0.3649,
-      "t_stat": 1.25,
-      "total_return": 0.7705
+      "mean_daily_bps": 31.28,
+      "annualized_return": 1.197,
+      "sharpe": 1.198,
+      "hit_rate_days": 0.5317,
+      "max_drawdown": -0.3623,
+      "t_stat": 1.2,
+      "total_return": 0.7732
     },
     "top5_long_bottom5_short": {
       "days": 252,
-      "mean_daily_bps": 19.41,
-      "annualized_return": 0.63,
-      "sharpe": 1.598,
-      "hit_rate_days": 0.5476,
-      "max_drawdown": -0.1733,
-      "t_stat": 1.6,
-      "total_return": 0.5561
+      "mean_daily_bps": 15.78,
+      "annualized_return": 0.4879,
+      "sharpe": 1.163,
+      "hit_rate_days": 0.5397,
+      "max_drawdown": -0.1935,
+      "t_stat": 1.16,
+      "total_return": 0.4043
     },
     "universe_equal_weight_long": {
       "days": 252,
-      "mean_daily_bps": 2.35,
-      "annualized_return": 0.061,
-      "sharpe": 0.426,
-      "hit_rate_days": 0.504,
-      "max_drawdown": -0.1067,
-      "t_stat": 0.43,
-      "total_return": 0.0509
+      "mean_daily_bps": 2.76,
+      "annualized_return": 0.072,
+      "sharpe": 0.501,
+      "hit_rate_days": 0.5119,
+      "max_drawdown": -0.1068,
+      "t_stat": 0.5,
+      "total_return": 0.0618
     },
     "spy_same_horizon": {
       "days": 252,
-      "mean_daily_bps": -0.95,
-      "annualized_return": -0.0236,
-      "sharpe": -0.158,
-      "hit_rate_days": 0.4841,
+      "mean_daily_bps": -0.81,
+      "annualized_return": -0.0201,
+      "sharpe": -0.134,
+      "hit_rate_days": 0.4881,
       "max_drawdown": -0.1356,
-      "t_stat": -0.16,
-      "total_return": -0.0346
+      "t_stat": -0.13,
+      "total_return": -0.0312
     }
   },
   "monthly_decile_long_short_net": {
-    "2025-12": 0.0102,
-    "2026-01": -0.0099,
-    "2026-02": -0.0272,
-    "2026-03": 0.0082,
-    "2026-04": 0.0328,
-    "2026-05": 0.0534,
-    "2026-06": -0.049,
-    "2026-07": 0.0124,
-    "2026-08": -0.0219,
-    "2026-09": 0.0246,
-    "2026-10": -0.0587,
-    "2026-11": 0.0085,
-    "2026-12": 0.0091
+    "2025-12": 0.0032,
+    "2026-01": -0.0034,
+    "2026-02": -0.0096,
+    "2026-03": 0.0126,
+    "2026-04": 0.0364,
+    "2026-05": 0.0518,
+    "2026-06": -0.0456,
+    "2026-07": 0.0109,
+    "2026-08": -0.019,
+    "2026-09": 0.031,
+    "2026-10": -0.0635,
+    "2026-11": -0.0002,
+    "2026-12": 0.0158
   },
   "qlib_topk_backtest_close_to_close": {
     "strategy": "TopkDropout topk=30 n_drop=3, deal at close, 5+5 bps, benchmark SPY",
-    "excess_return_annualized": 0.2993,
-    "information_ratio": 0.911,
-    "max_drawdown": -0.265,
+    "excess_return_annualized": 0.4061,
+    "information_ratio": 1.217,
+    "max_drawdown": -0.2074,
     "sessions": 252
   },
   "model_key": "cc",
