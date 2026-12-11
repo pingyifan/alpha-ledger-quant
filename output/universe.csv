@@ -625,7 +625,7 @@ P,Everpure,Information Technology,SP500
 PAG,Penske Automotive Group,Consumer Discretionary,SP400
 PANW,Palo Alto Networks,Information Technology,SP500
 PATH,UiPath,Information Technology,SP400
-PAYC,"Paycom Software, Inc.",Industrials,SP400
+PAYC,Paycom,Industrials,SP400
 PAYX,Paychex,Industrials,SP500
 PB,Prosperity Bancshares,Financials,SP400
 PBF,PBF Energy,Energy,SP400
@@ -687,7 +687,7 @@ RGA,Reinsurance Group of America,Financials,SP400
 RGEN,Repligen,Health Care,SP400
 RGLD,Royal Gold,Materials,SP400
 RH,RH,Consumer Discretionary,SP400
-RIG,Transocean Ltd.,Energy,SP400
+RIG,Transocean,Energy,SP400
 RJF,Raymond James Financial,Financials,SP500
 RKT,Rocket Companies,Financials,SP500
 RL,Ralph Lauren Corporation,Consumer Discretionary,SP500
