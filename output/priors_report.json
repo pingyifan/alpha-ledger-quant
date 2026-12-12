@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T12:07:53+00:00",
+  "generated_at": "2026-12-12T12:25:02+00:00",
   "panel": {
     "tickers": 901,
     "start": "2016-01-04",
-    "end": "2026-12-10",
-    "stock_days": 2359347,
-    "tradable_stock_days": 2306890
+    "end": "2026-12-11",
+    "stock_days": 2360248,
+    "tradable_stock_days": 2307785
   },
   "cost_round_trip_bps": 4.0,
   "tests": {
@@ -13,57 +13,57 @@
       {
         "condition": "gap <= -5%",
         "period": "full",
-        "n": 12216,
-        "mean_oc_bps": -43.1,
-        "median_oc_bps": -37.9,
-        "share_up": 0.4637,
-        "t_stat": -8.29,
-        "continuation_rate": 0.5335
+        "n": 12222,
+        "mean_oc_bps": -43.3,
+        "median_oc_bps": -38.1,
+        "share_up": 0.4634,
+        "t_stat": -8.34,
+        "continuation_rate": 0.5337
       },
       {
         "condition": "-5% < gap <= -2%",
         "period": "full",
-        "n": 60488,
-        "mean_oc_bps": 19.5,
-        "median_oc_bps": 18.2,
-        "share_up": 0.5245,
-        "t_stat": 14.54,
-        "continuation_rate": 0.4715
+        "n": 60523,
+        "mean_oc_bps": 19.4,
+        "median_oc_bps": 18.1,
+        "share_up": 0.5243,
+        "t_stat": 14.47,
+        "continuation_rate": 0.4717
       },
       {
         "condition": "-2% < gap <= -1%",
         "period": "full",
-        "n": 149783,
+        "n": 149826,
         "mean_oc_bps": 9.2,
         "median_oc_bps": 12.8,
         "share_up": 0.5265,
-        "t_stat": 15.29,
+        "t_stat": 15.25,
         "continuation_rate": 0.4689
       },
       {
         "condition": "-1% < gap <= -0.3%",
         "period": "full",
-        "n": 425141,
+        "n": 425305,
         "mean_oc_bps": 2.8,
-        "median_oc_bps": 7.9,
+        "median_oc_bps": 7.8,
         "share_up": 0.5212,
-        "t_stat": 10.56,
+        "t_stat": 10.52,
         "continuation_rate": 0.4732
       },
       {
         "condition": "flat (|gap| < 0.3%)",
         "period": "full",
-        "n": 871390,
+        "n": 871660,
         "mean_oc_bps": -0.1,
         "median_oc_bps": 2.1,
         "share_up": 0.5047,
-        "t_stat": -0.71,
-        "continuation_rate": 0.4853
+        "t_stat": -0.73,
+        "continuation_rate": 0.4851
       },
       {
         "condition": "+0.3% <= gap < +1%",
         "period": "full",
-        "n": 537612,
+        "n": 537865,
         "mean_oc_bps": 0.3,
         "median_oc_bps": 0.0,
         "share_up": 0.4959,
@@ -73,359 +73,359 @@
       {
         "condition": "+1% <= gap < +2%",
         "period": "full",
-        "n": 173426,
+        "n": 173515,
         "mean_oc_bps": 6.0,
         "median_oc_bps": 3.6,
-        "share_up": 0.5061,
-        "t_stat": 11.02,
-        "continuation_rate": 0.5061
+        "share_up": 0.5062,
+        "t_stat": 11.07,
+        "continuation_rate": 0.5062
       },
       {
         "condition": "+2% <= gap < +5%",
         "period": "full",
-        "n": 63849,
-        "mean_oc_bps": 1.8,
+        "n": 63879,
+        "mean_oc_bps": 1.7,
         "median_oc_bps": -5.4,
-        "share_up": 0.4899,
-        "t_stat": 1.43,
-        "continuation_rate": 0.4899
+        "share_up": 0.4898,
+        "t_stat": 1.39,
+        "continuation_rate": 0.4898
       },
       {
         "condition": "gap >= +5%",
         "period": "full",
-        "n": 12985,
-        "mean_oc_bps": 22.0,
+        "n": 12990,
+        "mean_oc_bps": 22.1,
         "median_oc_bps": -2.5,
-        "share_up": 0.4963,
-        "t_stat": 5.06,
-        "continuation_rate": 0.4963
+        "share_up": 0.4965,
+        "t_stat": 5.08,
+        "continuation_rate": 0.4965
       },
       {
         "condition": "gap <= -5%",
         "period": "last_24m",
-        "n": 2895,
-        "mean_oc_bps": -18.3,
-        "median_oc_bps": -28.3,
-        "share_up": 0.4777,
-        "t_stat": -1.81,
-        "continuation_rate": 0.5212
+        "n": 2900,
+        "mean_oc_bps": -19.9,
+        "median_oc_bps": -29.8,
+        "share_up": 0.4762,
+        "t_stat": -1.97,
+        "continuation_rate": 0.5228
       },
       {
         "condition": "-5% < gap <= -2%",
         "period": "last_24m",
-        "n": 15287,
-        "mean_oc_bps": 23.5,
-        "median_oc_bps": 34.5,
-        "share_up": 0.5483,
-        "t_stat": 8.42,
-        "continuation_rate": 0.4489
+        "n": 15318,
+        "mean_oc_bps": 23.0,
+        "median_oc_bps": 34.1,
+        "share_up": 0.5474,
+        "t_stat": 8.26,
+        "continuation_rate": 0.4498
       },
       {
         "condition": "-2% < gap <= -1%",
         "period": "last_24m",
-        "n": 35476,
-        "mean_oc_bps": 20.5,
-        "median_oc_bps": 20.0,
-        "share_up": 0.543,
-        "t_stat": 15.5,
-        "continuation_rate": 0.4536
+        "n": 35517,
+        "mean_oc_bps": 20.4,
+        "median_oc_bps": 19.9,
+        "share_up": 0.5428,
+        "t_stat": 15.44,
+        "continuation_rate": 0.4538
       },
       {
         "condition": "-1% < gap <= -0.3%",
         "period": "last_24m",
-        "n": 87703,
-        "mean_oc_bps": 6.5,
-        "median_oc_bps": 8.1,
-        "share_up": 0.5217,
-        "t_stat": 10.25,
-        "continuation_rate": 0.4744
+        "n": 87824,
+        "mean_oc_bps": 6.4,
+        "median_oc_bps": 8.0,
+        "share_up": 0.5215,
+        "t_stat": 10.19,
+        "continuation_rate": 0.4746
       },
       {
         "condition": "flat (|gap| < 0.3%)",
         "period": "last_24m",
-        "n": 150045,
-        "mean_oc_bps": -0.9,
+        "n": 150051,
+        "mean_oc_bps": -0.8,
         "median_oc_bps": 0.0,
-        "share_up": 0.4972,
-        "t_stat": -2.06,
-        "continuation_rate": 0.4836
+        "share_up": 0.4975,
+        "t_stat": -1.96,
+        "continuation_rate": 0.4835
       },
       {
         "condition": "+0.3% <= gap < +1%",
         "period": "last_24m",
-        "n": 98984,
-        "mean_oc_bps": -3.6,
-        "median_oc_bps": -5.5,
-        "share_up": 0.4817,
-        "t_stat": -6.26,
+        "n": 98871,
+        "mean_oc_bps": -3.5,
+        "median_oc_bps": -5.3,
+        "share_up": 0.4821,
+        "t_stat": -6.11,
+        "continuation_rate": 0.4821
+      },
+      {
+        "condition": "+1% <= gap < +2%",
+        "period": "last_24m",
+        "n": 39563,
+        "mean_oc_bps": -3.2,
+        "median_oc_bps": -7.7,
+        "share_up": 0.4816,
+        "t_stat": -2.84,
+        "continuation_rate": 0.4816
+      },
+      {
+        "condition": "+2% <= gap < +5%",
+        "period": "last_24m",
+        "n": 16260,
+        "mean_oc_bps": -27.5,
+        "median_oc_bps": -29.4,
+        "share_up": 0.4534,
+        "t_stat": -11.1,
+        "continuation_rate": 0.4534
+      },
+      {
+        "condition": "gap >= +5%",
+        "period": "last_24m",
+        "n": 3217,
+        "mean_oc_bps": -50.4,
+        "median_oc_bps": -58.6,
+        "share_up": 0.4293,
+        "t_stat": -6.22,
+        "continuation_rate": 0.4293
+      },
+      {
+        "condition": "gap <= -5%",
+        "period": "last_12m",
+        "n": 1488,
+        "mean_oc_bps": 19.6,
+        "median_oc_bps": 7.3,
+        "share_up": 0.5067,
+        "t_stat": 1.45,
+        "continuation_rate": 0.4919
+      },
+      {
+        "condition": "-5% < gap <= -2%",
+        "period": "last_12m",
+        "n": 8295,
+        "mean_oc_bps": 13.9,
+        "median_oc_bps": 25.0,
+        "share_up": 0.5342,
+        "t_stat": 3.79,
+        "continuation_rate": 0.4623
+      },
+      {
+        "condition": "-2% < gap <= -1%",
+        "period": "last_12m",
+        "n": 19863,
+        "mean_oc_bps": 2.6,
+        "median_oc_bps": 10.7,
+        "share_up": 0.5203,
+        "t_stat": 1.56,
+        "continuation_rate": 0.4759
+      },
+      {
+        "condition": "-1% < gap <= -0.3%",
+        "period": "last_12m",
+        "n": 44329,
+        "mean_oc_bps": 1.1,
+        "median_oc_bps": 4.1,
+        "share_up": 0.5091,
+        "t_stat": 1.18,
+        "continuation_rate": 0.4873
+      },
+      {
+        "condition": "flat (|gap| < 0.3%)",
+        "period": "last_12m",
+        "n": 67419,
+        "mean_oc_bps": -4.7,
+        "median_oc_bps": -4.5,
+        "share_up": 0.4833,
+        "t_stat": -6.99,
         "continuation_rate": 0.4817
       },
       {
-        "condition": "+1% <= gap < +2%",
-        "period": "last_24m",
-        "n": 39649,
-        "mean_oc_bps": -3.3,
-        "median_oc_bps": -7.8,
-        "share_up": 0.4812,
-        "t_stat": -2.89,
-        "continuation_rate": 0.4812
-      },
-      {
-        "condition": "+2% <= gap < +5%",
-        "period": "last_24m",
-        "n": 16261,
-        "mean_oc_bps": -27.4,
-        "median_oc_bps": -29.2,
-        "share_up": 0.4537,
-        "t_stat": -11.07,
-        "continuation_rate": 0.4537
-      },
-      {
-        "condition": "gap >= +5%",
-        "period": "last_24m",
-        "n": 3214,
-        "mean_oc_bps": -51.0,
-        "median_oc_bps": -58.6,
-        "share_up": 0.4291,
-        "t_stat": -6.28,
-        "continuation_rate": 0.4291
-      },
-      {
-        "condition": "gap <= -5%",
-        "period": "last_12m",
-        "n": 1482,
-        "mean_oc_bps": 22.3,
-        "median_oc_bps": 8.8,
-        "share_up": 0.5094,
-        "t_stat": 1.65,
-        "continuation_rate": 0.4892
-      },
-      {
-        "condition": "-5% < gap <= -2%",
-        "period": "last_12m",
-        "n": 8273,
-        "mean_oc_bps": 14.8,
-        "median_oc_bps": 26.4,
-        "share_up": 0.5358,
-        "t_stat": 4.03,
-        "continuation_rate": 0.4607
-      },
-      {
-        "condition": "-2% < gap <= -1%",
-        "period": "last_12m",
-        "n": 19876,
-        "mean_oc_bps": 3.1,
-        "median_oc_bps": 11.0,
-        "share_up": 0.521,
-        "t_stat": 1.85,
-        "continuation_rate": 0.4752
-      },
-      {
-        "condition": "-1% < gap <= -0.3%",
-        "period": "last_12m",
-        "n": 44310,
-        "mean_oc_bps": 1.5,
-        "median_oc_bps": 4.5,
-        "share_up": 0.5102,
-        "t_stat": 1.67,
-        "continuation_rate": 0.4862
-      },
-      {
-        "condition": "flat (|gap| < 0.3%)",
-        "period": "last_12m",
-        "n": 67514,
-        "mean_oc_bps": -4.2,
-        "median_oc_bps": -4.1,
-        "share_up": 0.4847,
-        "t_stat": -6.24,
-        "continuation_rate": 0.4819
-      },
-      {
         "condition": "+0.3% <= gap < +1%",
         "period": "last_12m",
-        "n": 48785,
-        "mean_oc_bps": -7.4,
-        "median_oc_bps": -11.0,
-        "share_up": 0.4676,
-        "t_stat": -8.9,
-        "continuation_rate": 0.4676
+        "n": 48769,
+        "mean_oc_bps": -7.9,
+        "median_oc_bps": -11.4,
+        "share_up": 0.4665,
+        "t_stat": -9.41,
+        "continuation_rate": 0.4665
       },
       {
         "condition": "+1% <= gap < +2%",
         "period": "last_12m",
-        "n": 24032,
-        "mean_oc_bps": -5.6,
+        "n": 24084,
+        "mean_oc_bps": -5.5,
         "median_oc_bps": -13.9,
-        "share_up": 0.4676,
-        "t_stat": -3.75,
-        "continuation_rate": 0.4676
+        "share_up": 0.4678,
+        "t_stat": -3.74,
+        "continuation_rate": 0.4678
       },
       {
         "condition": "+2% <= gap < +5%",
         "period": "last_12m",
-        "n": 9689,
+        "n": 9714,
         "mean_oc_bps": 1.8,
         "median_oc_bps": -8.3,
-        "share_up": 0.4865,
-        "t_stat": 0.59,
-        "continuation_rate": 0.4865
+        "share_up": 0.4864,
+        "t_stat": 0.58,
+        "continuation_rate": 0.4864
       },
       {
         "condition": "gap >= +5%",
         "period": "last_12m",
-        "n": 1857,
-        "mean_oc_bps": -29.6,
+        "n": 1859,
+        "mean_oc_bps": -28.9,
         "median_oc_bps": -38.5,
-        "share_up": 0.4448,
-        "t_stat": -2.84,
-        "continuation_rate": 0.4448
+        "share_up": 0.4449,
+        "t_stat": -2.78,
+        "continuation_rate": 0.4449
       }
     ],
     "day_two_after_big_move": [
       {
         "condition": "yesterday +10% or more",
         "period": "full",
-        "n": 7725,
-        "mean_oc_bps": -11.7,
-        "median_oc_bps": -16.2,
-        "share_up": 0.479,
+        "n": 7724,
+        "mean_oc_bps": -11.8,
+        "median_oc_bps": -16.3,
+        "share_up": 0.4789,
         "t_stat": -2.12,
-        "continuation_rate": 0.479
+        "continuation_rate": 0.4789
       },
       {
         "condition": "yesterday +5% to +10%",
         "period": "full",
-        "n": 38573,
+        "n": 38577,
         "mean_oc_bps": 1.0,
-        "median_oc_bps": -0.5,
+        "median_oc_bps": -0.4,
         "share_up": 0.4961,
-        "t_stat": 0.59,
+        "t_stat": 0.6,
         "continuation_rate": 0.4961
       },
       {
         "condition": "yesterday -5% to -10%",
         "period": "full",
-        "n": 36517,
+        "n": 36665,
         "mean_oc_bps": 19.4,
-        "median_oc_bps": 15.3,
-        "share_up": 0.5202,
-        "t_stat": 10.26,
-        "continuation_rate": 0.4761
+        "median_oc_bps": 15.5,
+        "share_up": 0.5206,
+        "t_stat": 10.31,
+        "continuation_rate": 0.4757
       },
       {
         "condition": "yesterday -10% or worse",
         "period": "full",
         "n": 6211,
-        "mean_oc_bps": 69.5,
+        "mean_oc_bps": 69.4,
         "median_oc_bps": 41.4,
         "share_up": 0.5382,
-        "t_stat": 9.03,
+        "t_stat": 9.01,
         "continuation_rate": 0.4587
       },
       {
         "condition": "yesterday +10% or more",
         "period": "last_24m",
-        "n": 1829,
-        "mean_oc_bps": -54.4,
-        "median_oc_bps": -59.3,
-        "share_up": 0.4281,
-        "t_stat": -5.65,
-        "continuation_rate": 0.4281
+        "n": 1827,
+        "mean_oc_bps": -54.7,
+        "median_oc_bps": -59.4,
+        "share_up": 0.4275,
+        "t_stat": -5.67,
+        "continuation_rate": 0.4275
       },
       {
         "condition": "yesterday +5% to +10%",
         "period": "last_24m",
-        "n": 9389,
-        "mean_oc_bps": 12.7,
+        "n": 9387,
+        "mean_oc_bps": 12.6,
         "median_oc_bps": 6.1,
-        "share_up": 0.5094,
-        "t_stat": 3.87,
-        "continuation_rate": 0.5094
+        "share_up": 0.5093,
+        "t_stat": 3.84,
+        "continuation_rate": 0.5093
       },
       {
         "condition": "yesterday -5% to -10%",
         "period": "last_24m",
-        "n": 8839,
-        "mean_oc_bps": 31.7,
-        "median_oc_bps": 21.7,
-        "share_up": 0.534,
-        "t_stat": 8.05,
-        "continuation_rate": 0.464
+        "n": 8970,
+        "mean_oc_bps": 31.8,
+        "median_oc_bps": 22.8,
+        "share_up": 0.5356,
+        "t_stat": 8.18,
+        "continuation_rate": 0.4624
       },
       {
         "condition": "yesterday -10% or worse",
         "period": "last_24m",
         "n": 1566,
-        "mean_oc_bps": -7.3,
-        "median_oc_bps": -4.2,
-        "share_up": 0.4911,
-        "t_stat": -0.62,
-        "continuation_rate": 0.5077
+        "mean_oc_bps": -7.4,
+        "median_oc_bps": -4.1,
+        "share_up": 0.4917,
+        "t_stat": -0.63,
+        "continuation_rate": 0.507
       },
       {
         "condition": "yesterday +10% or more",
         "period": "last_12m",
-        "n": 932,
-        "mean_oc_bps": 2.2,
-        "median_oc_bps": -4.9,
-        "share_up": 0.4925,
-        "t_stat": 0.16,
-        "continuation_rate": 0.4925
+        "n": 930,
+        "mean_oc_bps": 2.5,
+        "median_oc_bps": -4.3,
+        "share_up": 0.4935,
+        "t_stat": 0.17,
+        "continuation_rate": 0.4935
       },
       {
         "condition": "yesterday +5% to +10%",
         "period": "last_12m",
-        "n": 5718,
-        "mean_oc_bps": 21.3,
-        "median_oc_bps": 17.9,
-        "share_up": 0.5247,
-        "t_stat": 4.96,
-        "continuation_rate": 0.5247
+        "n": 5680,
+        "mean_oc_bps": 20.3,
+        "median_oc_bps": 16.6,
+        "share_up": 0.5227,
+        "t_stat": 4.72,
+        "continuation_rate": 0.5227
       },
       {
         "condition": "yesterday -5% to -10%",
         "period": "last_12m",
-        "n": 5012,
-        "mean_oc_bps": -6.6,
-        "median_oc_bps": -4.6,
-        "share_up": 0.4918,
-        "t_stat": -1.34,
-        "continuation_rate": 0.506
+        "n": 5153,
+        "mean_oc_bps": -5.7,
+        "median_oc_bps": -2.4,
+        "share_up": 0.4952,
+        "t_stat": -1.18,
+        "continuation_rate": 0.5026
       },
       {
         "condition": "yesterday -10% or worse",
         "period": "last_12m",
-        "n": 786,
-        "mean_oc_bps": -49.4,
+        "n": 788,
+        "mean_oc_bps": -50.6,
         "median_oc_bps": -47.5,
-        "share_up": 0.4555,
-        "t_stat": -2.88,
-        "continuation_rate": 0.5445
+        "share_up": 0.4556,
+        "t_stat": -2.94,
+        "continuation_rate": 0.5444
       }
     ],
     "three_day_move": [
       {
         "condition": "3-day return <= -15%",
         "period": "full",
-        "n": 8458,
-        "mean_oc_bps": 33.5,
-        "median_oc_bps": 11.0,
-        "share_up": 0.5084,
-        "t_stat": 4.97
+        "n": 8457,
+        "mean_oc_bps": 33.4,
+        "median_oc_bps": 10.9,
+        "share_up": 0.5083,
+        "t_stat": 4.96
       },
       {
         "condition": "3-day return -15% to -10%",
         "period": "full",
-        "n": 20341,
+        "n": 20347,
         "mean_oc_bps": 18.3,
         "median_oc_bps": 9.0,
-        "share_up": 0.5103,
+        "share_up": 0.5102,
         "t_stat": 6.51
       },
       {
         "condition": "3-day return >= +15%",
         "period": "full",
-        "n": 11472,
+        "n": 11473,
         "mean_oc_bps": 0.9,
         "median_oc_bps": -3.3,
         "share_up": 0.4939,
@@ -434,112 +434,112 @@
       {
         "condition": "3-day return <= -15%",
         "period": "last_24m",
-        "n": 2138,
-        "mean_oc_bps": 10.4,
+        "n": 2135,
+        "mean_oc_bps": 10.3,
         "median_oc_bps": -7.0,
-        "share_up": 0.4911,
-        "t_stat": 0.92
+        "share_up": 0.4913,
+        "t_stat": 0.91
       },
       {
         "condition": "3-day return -15% to -10%",
         "period": "last_24m",
-        "n": 5178,
-        "mean_oc_bps": 21.6,
+        "n": 5179,
+        "mean_oc_bps": 21.2,
         "median_oc_bps": 0.0,
-        "share_up": 0.4983,
-        "t_stat": 3.63
+        "share_up": 0.4982,
+        "t_stat": 3.56
       },
       {
         "condition": "3-day return >= +15%",
         "period": "last_24m",
-        "n": 2690,
-        "mean_oc_bps": 12.1,
+        "n": 2691,
+        "mean_oc_bps": 12.2,
         "median_oc_bps": 6.7,
-        "share_up": 0.5115,
-        "t_stat": 1.59
+        "share_up": 0.5113,
+        "t_stat": 1.6
       },
       {
         "condition": "3-day return <= -15%",
         "period": "last_12m",
-        "n": 973,
-        "mean_oc_bps": 24.9,
-        "median_oc_bps": 8.6,
-        "share_up": 0.5067,
-        "t_stat": 1.78
+        "n": 972,
+        "mean_oc_bps": 24.0,
+        "median_oc_bps": 8.0,
+        "share_up": 0.5062,
+        "t_stat": 1.71
       },
       {
         "condition": "3-day return -15% to -10%",
         "period": "last_12m",
-        "n": 2790,
-        "mean_oc_bps": -10.5,
-        "median_oc_bps": -15.5,
-        "share_up": 0.4735,
-        "t_stat": -1.52
+        "n": 2794,
+        "mean_oc_bps": -11.0,
+        "median_oc_bps": -15.8,
+        "share_up": 0.4724,
+        "t_stat": -1.59
       },
       {
         "condition": "3-day return >= +15%",
         "period": "last_12m",
-        "n": 1589,
-        "mean_oc_bps": 21.1,
-        "median_oc_bps": 18.8,
-        "share_up": 0.5261,
-        "t_stat": 2.09
+        "n": 1588,
+        "mean_oc_bps": 21.4,
+        "median_oc_bps": 18.9,
+        "share_up": 0.5264,
+        "t_stat": 2.12
       }
     ],
     "momentum_20d": [
       {
         "condition": "momentum top decile (20d)",
         "period": "full",
-        "n": 231540,
+        "n": 231627,
         "mean_oc_bps": 1.9,
         "median_oc_bps": 2.5,
         "share_up": 0.5041,
-        "t_stat": 4.0
+        "t_stat": 4.01
       },
       {
         "condition": "momentum bottom decile (20d)",
         "period": "full",
-        "n": 231830,
+        "n": 231919,
         "mean_oc_bps": 2.7,
         "median_oc_bps": 1.7,
-        "share_up": 0.5019,
-        "t_stat": 5.33
+        "share_up": 0.502,
+        "t_stat": 5.32
       },
       {
         "condition": "momentum top decile (20d)",
         "period": "last_24m",
         "n": 45090,
-        "mean_oc_bps": 2.5,
-        "median_oc_bps": 2.5,
-        "share_up": 0.5041,
-        "t_stat": 2.02
+        "mean_oc_bps": 2.4,
+        "median_oc_bps": 2.4,
+        "share_up": 0.5039,
+        "t_stat": 1.96
       },
       {
         "condition": "momentum bottom decile (20d)",
         "period": "last_24m",
         "n": 45181,
-        "mean_oc_bps": -0.2,
-        "median_oc_bps": -0.7,
-        "share_up": 0.4961,
-        "t_stat": -0.17
+        "mean_oc_bps": -0.1,
+        "median_oc_bps": -0.4,
+        "share_up": 0.4964,
+        "t_stat": -0.09
       },
       {
         "condition": "momentum top decile (20d)",
         "period": "last_12m",
         "n": 22590,
-        "mean_oc_bps": 2.3,
-        "median_oc_bps": -1.8,
-        "share_up": 0.4948,
-        "t_stat": 1.25
+        "mean_oc_bps": 1.8,
+        "median_oc_bps": -2.0,
+        "share_up": 0.4941,
+        "t_stat": 1.01
       },
       {
         "condition": "momentum bottom decile (20d)",
         "period": "last_12m",
         "n": 22681,
-        "mean_oc_bps": -6.1,
-        "median_oc_bps": -4.9,
-        "share_up": 0.4879,
-        "t_stat": -3.34
+        "mean_oc_bps": -6.5,
+        "median_oc_bps": -5.3,
+        "share_up": 0.4875,
+        "t_stat": -3.57
       }
     ],
     "base_rate_by_year": [
@@ -551,7 +551,7 @@
       },
       {
         "year": 2017,
-        "n": 197552,
+        "n": 197549,
         "share_up": 0.5141,
         "mean_oc_bps": 2.6
       },
@@ -593,7 +593,7 @@
       },
       {
         "year": 2024,
-        "n": 224213,
+        "n": 224211,
         "share_up": 0.5033,
         "mean_oc_bps": -0.8
       },
@@ -605,20 +605,20 @@
       },
       {
         "year": 2026,
-        "n": 213246,
-        "share_up": 0.4918,
-        "mean_oc_bps": -1.4
+        "n": 214146,
+        "share_up": 0.4917,
+        "mean_oc_bps": -1.5
       }
     ],
     "spy": [
       {
         "condition": "SPY all sessions",
         "period": "full",
-        "n": 2751,
-        "mean_oc_bps": 1.8,
-        "median_oc_bps": 5.4,
-        "share_up": 0.5394,
-        "t_stat": 1.14
+        "n": 2752,
+        "mean_oc_bps": 1.9,
+        "median_oc_bps": 5.5,
+        "share_up": 0.5396,
+        "t_stat": 1.15
       },
       {
         "condition": "SPY gap >= +0.5%",
@@ -652,11 +652,11 @@
       {
         "condition": "SPY after a -1% day",
         "period": "full",
-        "n": 302,
-        "mean_oc_bps": 6.9,
-        "median_oc_bps": 0.9,
-        "share_up": 0.5132,
-        "t_stat": 0.88
+        "n": 303,
+        "mean_oc_bps": 7.0,
+        "median_oc_bps": 1.0,
+        "share_up": 0.5149,
+        "t_stat": 0.89
       },
       {
         "condition": "SPY all sessions",
@@ -665,7 +665,7 @@
         "mean_oc_bps": 0.3,
         "median_oc_bps": 4.5,
         "share_up": 0.521,
-        "t_stat": 0.06
+        "t_stat": 0.07
       },
       {
         "condition": "SPY gap >= +0.5%",
@@ -699,20 +699,20 @@
       {
         "condition": "SPY after a -1% day",
         "period": "last_24m",
-        "n": 60,
-        "mean_oc_bps": 31.3,
-        "median_oc_bps": 6.0,
-        "share_up": 0.5667,
-        "t_stat": 1.35
+        "n": 61,
+        "mean_oc_bps": 31.4,
+        "median_oc_bps": 6.4,
+        "share_up": 0.5738,
+        "t_stat": 1.37
       },
       {
         "condition": "SPY all sessions",
         "period": "last_12m",
         "n": 251,
-        "mean_oc_bps": -3.4,
+        "mean_oc_bps": -3.5,
         "median_oc_bps": 0.9,
         "share_up": 0.51,
-        "t_stat": -0.73
+        "t_stat": -0.75
       },
       {
         "condition": "SPY gap >= +0.5%",
@@ -746,11 +746,11 @@
       {
         "condition": "SPY after a -1% day",
         "period": "last_12m",
-        "n": 29,
-        "mean_oc_bps": -15.2,
-        "median_oc_bps": -15.9,
-        "share_up": 0.4138,
-        "t_stat": -0.83
+        "n": 30,
+        "mean_oc_bps": -13.5,
+        "median_oc_bps": -14.8,
+        "share_up": 0.4333,
+        "t_stat": -0.76
       }
     ],
     "spy_base_rate_by_year": [
@@ -816,23 +816,23 @@
       },
       {
         "year": 2026,
-        "n": 237,
-        "share_up": 0.5148,
-        "mean_oc_bps": -2.9
+        "n": 238,
+        "share_up": 0.5168,
+        "mean_oc_bps": -2.7
       }
     ]
   },
   "verdicts": {
-    "long a stock that gapped up 2-5% (continuation)": "no reliable edge (mean +1.8 bps, t = 1.43, n = 63,849)",
-    "long a stock that gapped up 5%+ (continuation)": "supported: +22.0 bps/session for that side, clears 4 bps costs (t = 5.06, n = 12,985)",
-    "short a stock that gapped down 2-5% (continuation)": "goes the other way: -19.5 bps/session for that side (t = -14.54, n = 60,488)",
-    "short a stock that gapped down 5%+ (continuation)": "supported: +43.1 bps/session for that side, clears 4 bps costs (t = 8.29, n = 12,216)",
-    "fade a +5% gap (short)": "goes the other way: -22.0 bps/session for that side (t = -5.06, n = 12,985)",
-    "fade a -5% gap (long)": "goes the other way: -43.1 bps/session for that side (t = -8.29, n = 12,216)",
-    "day-two fade after a +10% day (short)": "supported: +11.7 bps/session for that side, clears 4 bps costs (t = 2.12, n = 7,725)",
-    "day-two bounce after a -10% day (long)": "supported: +69.5 bps/session for that side, clears 4 bps costs (t = 9.03, n = 6,211)",
-    "oversold bounce after a -15% three-day drop (long)": "supported: +33.5 bps/session for that side, clears 4 bps costs (t = 4.97, n = 8,458)",
-    "20-day momentum top decile (long)": "positive but inside costs (+1.9 bps vs 4 bps, t = 4.0, n = 231,540)",
-    "20-day momentum bottom decile (short)": "goes the other way: -2.7 bps/session for that side (t = -5.33, n = 231,830)"
+    "long a stock that gapped up 2-5% (continuation)": "no reliable edge (mean +1.7 bps, t = 1.39, n = 63,879)",
+    "long a stock that gapped up 5%+ (continuation)": "supported: +22.1 bps/session for that side, clears 4 bps costs (t = 5.08, n = 12,990)",
+    "short a stock that gapped down 2-5% (continuation)": "goes the other way: -19.4 bps/session for that side (t = -14.47, n = 60,523)",
+    "short a stock that gapped down 5%+ (continuation)": "supported: +43.3 bps/session for that side, clears 4 bps costs (t = 8.34, n = 12,222)",
+    "fade a +5% gap (short)": "goes the other way: -22.1 bps/session for that side (t = -5.08, n = 12,990)",
+    "fade a -5% gap (long)": "goes the other way: -43.3 bps/session for that side (t = -8.34, n = 12,222)",
+    "day-two fade after a +10% day (short)": "supported: +11.8 bps/session for that side, clears 4 bps costs (t = 2.12, n = 7,724)",
+    "day-two bounce after a -10% day (long)": "supported: +69.4 bps/session for that side, clears 4 bps costs (t = 9.01, n = 6,211)",
+    "oversold bounce after a -15% three-day drop (long)": "supported: +33.4 bps/session for that side, clears 4 bps costs (t = 4.96, n = 8,457)",
+    "20-day momentum top decile (long)": "positive but inside costs (+1.9 bps vs 4 bps, t = 4.01, n = 231,627)",
+    "20-day momentum bottom decile (short)": "goes the other way: -2.7 bps/session for that side (t = -5.32, n = 231,919)"
   }
 }
