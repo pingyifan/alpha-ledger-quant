@@ -1,3 +1,2 @@
 asof_date,model,horizon,ticker,name,sector,index,score,rank,rank_pct,decile,close,adv20_usd,tradable
-2026-12-17,cc,"next session close to the following session's close (Qlib's native one-session hold, includes the overnight)",GHC,Graham Holdings,Consumer Discretionary,SP400,0.017255,1,1.0,10,1112.07,32181760.0,True
-2026-12-17,cc,"next session close to the following session's close (Qlib's native one-session hold, includes the overnight)",TXCP,Texas Capital Bancshares[35],Financials,SP400,0.004313,2,0.0,1,82.65,43499584.0,True
+2026-12-18,cc,"next session close to the following session's close (Qlib's native one-session hold, includes the overnight)",TXCP,Texas Capital Bancshares[35],Financials,SP400,-0.002768,1,1.0,10,83.14,45431810.0,True

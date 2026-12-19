@@ -1,3 +1,2 @@
 asof_date,model,horizon,ticker,name,sector,index,score,rank,rank_pct,decile,close,adv20_usd,tradable
-2026-12-17,oc,next session open-to-close (the ledger's day-trade rule),GHC,Graham Holdings,Consumer Discretionary,SP400,0.005228,1,1.0,10,1112.07,32181760.0,True
-2026-12-17,oc,next session open-to-close (the ledger's day-trade rule),TXCP,Texas Capital Bancshares[35],Financials,SP400,0.00196,2,0.0,1,82.65,43499584.0,True
+2026-12-18,oc,next session open-to-close (the ledger's day-trade rule),TXCP,Texas Capital Bancshares[35],Financials,SP400,-0.001255,1,1.0,10,83.14,45431810.0,True

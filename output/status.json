@@ -1,18 +1,18 @@
 {
-  "started_at": "2026-12-18T02:13:22+00:00",
+  "started_at": "2026-12-19T02:02:57+00:00",
   "steps": {
     "universe": {
       "ok": true,
-      "seconds": 0.2,
+      "seconds": 0.4,
       "info": {
         "tickers": 906
       }
     },
     "download": {
       "ok": true,
-      "seconds": 83.9,
+      "seconds": 96.9,
       "info": {
-        "downloaded_at": "2026-12-18T02:14:45+00:00",
+        "downloaded_at": "2026-12-19T02:04:33+00:00",
         "start": "2016-01-01",
         "requested": 907,
         "written": 905,
@@ -20,71 +20,136 @@
           "VYLR"
         ],
         "last_dates": {
-          "2026-12-16": 903,
-          "2026-12-17": 2
+          "2026-12-17": 904,
+          "2026-12-18": 1
         },
         "missing_n": 0
       }
     },
     "bin": {
       "ok": true,
-      "seconds": 13.5,
+      "seconds": 15.5,
       "info": {
         "csv_files": 905,
         "instruments_all": 905,
         "instruments_stocks": 902,
         "calendar_start": "2016-01-04",
-        "calendar_end": "2026-12-17",
-        "calendar_days": 2756
+        "calendar_end": "2026-12-18",
+        "calendar_days": 2757
       }
     },
     "train:oc": {
       "ok": true,
-      "seconds": 102.4,
+      "seconds": 109.1,
+      "info": {
+        "dates": {
+          "start": "2016-01-01",
+          "train_end": "2025-12-16",
+          "valid_start": "2025-12-17",
+          "valid_end": "2026-12-17",
+          "end": "2026-12-18"
+        },
+        "best_iteration": 2,
+        "validation": {
+          "days": 251,
+          "ic_mean": -0.00377,
+          "ic_std": 0.13097,
+          "icir": -0.0288,
+          "rank_ic_mean": -0.00136,
+          "rank_icir": -0.0115,
+          "ic_positive_days": 0.5219,
+          "best_iteration": 2,
+          "train_l2": 0.9952248074321072,
+          "valid_l2": 1.0000963904978426
+        }
+      }
+    },
+    "score:oc": {
+      "ok": true,
+      "seconds": 3.5,
+      "info": {
+        "model": "oc",
+        "asof_date": "2026-12-18",
+        "n_scored": 1,
+        "n_tradable": 1,
+        "top5": [
+          "TXCP"
+        ],
+        "bottom5": [
+          "TXCP"
+        ]
+      }
+    },
+    "evaluate:oc": {
+      "ok": true,
+      "seconds": 16.5,
+      "info": {
+        "window": {
+          "start": "2025-12-17",
+          "end": "2026-12-17",
+          "sessions": 251
+        },
+        "signal": {
+          "ic_mean": -0.00377,
+          "icir": -0.0288,
+          "rank_ic_mean": -0.00136,
+          "rank_icir": -0.0115,
+          "ic_positive_days": 0.5198
+        },
+        "name_day_hit_rates": {
+          "top5_long_hit_rate": 0.4845,
+          "bottom5_short_hit_rate": 0.4924,
+          "top_decile_long_hit_rate": 0.4829,
+          "bottom_decile_short_hit_rate": 0.5042,
+          "universe_up_share": 0.4899
+        }
+      }
+    },
+    "train:cc": {
+      "ok": true,
+      "seconds": 155.9,
       "info": {
         "dates": {
           "start": "2016-01-01",
           "train_end": "2025-12-15",
           "valid_start": "2025-12-16",
           "valid_end": "2026-12-16",
-          "end": "2026-12-17"
+          "end": "2026-12-18"
         },
-        "best_iteration": 2,
+        "best_iteration": 157,
         "validation": {
           "days": 251,
-          "ic_mean": -0.00591,
-          "ic_std": 0.13026,
-          "icir": -0.0453,
-          "rank_ic_mean": -0.0023,
-          "rank_icir": -0.0205,
-          "ic_positive_days": 0.494,
-          "best_iteration": 2,
-          "train_l2": 0.9952076494712008,
-          "valid_l2": 1.0001947411200725
+          "ic_mean": 0.02709,
+          "ic_std": 0.22483,
+          "icir": 0.1205,
+          "rank_ic_mean": 0.01784,
+          "rank_icir": 0.0919,
+          "ic_positive_days": 0.5697,
+          "best_iteration": 157,
+          "train_l2": 0.993600155485158,
+          "valid_l2": 0.9983016174830502
         }
       }
     },
-    "score:oc": {
+    "score:cc": {
       "ok": true,
-      "seconds": 3.0,
+      "seconds": 3.6,
       "info": {
-        "model": "oc",
-        "asof_date": "2026-12-17",
-        "n_scored": 2,
-        "n_tradable": 2,
+        "model": "cc",
+        "asof_date": "2026-12-18",
+        "n_scored": 1,
+        "n_tradable": 1,
         "top5": [
-          "GHC",
           "TXCP"
         ],
         "bottom5": [
-          "TXCP",
-          "GHC"
+          "TXCP"
         ]
       }
     },
-    "evaluate:oc": {
+    "evaluate:cc": {
       "ok": true,
-      "seconds": 13.9,
+      "seconds": 16.3,
       "info": {
         "window": {
           "start": "2025-12-16",
@@ -92,181 +157,112 @@
           "sessions": 251
         },
         "signal": {
-          "ic_mean": -0.00191,
-          "icir": -0.0132,
-          "rank_ic_mean": 0.00168,
-          "rank_icir": 0.0131,
-          "ic_positive_days": 0.496
+          "ic_mean": 0.02709,
+          "icir": 0.1205,
+          "rank_ic_mean": 0.01784,
+          "rank_icir": 0.0919,
+          "ic_positive_days": 0.5675
         },
         "name_day_hit_rates": {
-          "top5_long_hit_rate": 0.4781,
-          "bottom5_short_hit_rate": 0.4972,
-          "top_decile_long_hit_rate": 0.4826,
-          "bottom_decile_short_hit_rate": 0.5077,
-          "universe_up_share": 0.4886
-        }
-      }
-    },
-    "train:cc": {
-      "ok": true,
-      "seconds": 144.1,
-      "info": {
-        "dates": {
-          "start": "2016-01-01",
-          "train_end": "2025-12-12",
-          "valid_start": "2025-12-15",
-          "valid_end": "2026-12-15",
-          "end": "2026-12-17"
-        },
-        "best_iteration": 156,
-        "validation": {
-          "days": 251,
-          "ic_mean": 0.02541,
-          "ic_std": 0.22538,
-          "icir": 0.1128,
-          "rank_ic_mean": 0.01614,
-          "rank_icir": 0.0832,
-          "ic_positive_days": 0.5737,
-          "best_iteration": 156,
-          "train_l2": 0.9936321208820664,
-          "valid_l2": 0.9983308913681327
-        }
-      }
-    },
-    "score:cc": {
-      "ok": true,
-      "seconds": 3.1,
-      "info": {
-        "model": "cc",
-        "asof_date": "2026-12-17",
-        "n_scored": 2,
-        "n_tradable": 2,
-        "top5": [
-          "GHC",
-          "TXCP"
-        ],
-        "bottom5": [
-          "TXCP",
-          "GHC"
-        ]
-      }
-    },
-    "evaluate:cc": {
-      "ok": true,
-      "seconds": 13.0,
-      "info": {
-        "window": {
-          "start": "2025-12-15",
-          "end": "2026-12-15",
-          "sessions": 251
-        },
-        "signal": {
-          "ic_mean": 0.02135,
-          "icir": 0.0912,
-          "rank_ic_mean": 0.01211,
-          "rank_icir": 0.0594,
-          "ic_positive_days": 0.5714
-        },
-        "name_day_hit_rates": {
-          "top5_long_hit_rate": 0.5267,
-          "bottom5_short_hit_rate": 0.4884,
-          "top_decile_long_hit_rate": 0.505,
-          "bottom_decile_short_hit_rate": 0.4946,
-          "universe_up_share": 0.502
+          "top5_long_hit_rate": 0.5092,
+          "bottom5_short_hit_rate": 0.506,
+          "top_decile_long_hit_rate": 0.5066,
+          "bottom_decile_short_hit_rate": 0.4924,
+          "universe_up_share": 0.5032
         }
       }
     },
     "priors": {
       "ok": true,
-      "seconds": 13.8,
+      "seconds": 14.0,
       "info": {
         "panel": {
           "tickers": 902,
           "start": "2016-01-04",
-          "end": "2026-12-17",
-          "stock_days": 2365708,
-          "tradable_stock_days": 2313220
+          "end": "2026-12-18",
+          "stock_days": 2366609,
+          "tradable_stock_days": 2314122
         },
         "verdicts": {
-          "long a stock that gapped up 2-5% (continuation)": "no reliable edge (mean +1.7 bps, t = 1.39, n = 64,094)",
-          "long a stock that gapped up 5%+ (continuation)": "supported: +22.6 bps/session for that side, clears 4 bps costs (t = 5.22, n = 13,043)",
-          "short a stock that gapped down 2-5% (continuation)": "goes the other way: -19.5 bps/session for that side (t = -14.54, n = 60,652)",
+          "long a stock that gapped up 2-5% (continuation)": "no reliable edge (mean +2.0 bps, t = 1.62, n = 64,183)",
+          "long a stock that gapped up 5%+ (continuation)": "supported: +22.8 bps/session for that side, clears 4 bps costs (t = 5.27, n = 13,066)",
+          "short a stock that gapped down 2-5% (continuation)": "goes the other way: -19.5 bps/session for that side (t = -14.55, n = 60,658)",
           "short a stock that gapped down 5%+ (continuation)": "supported: +43.1 bps/session for that side, clears 4 bps costs (t = 8.32, n = 12,249)",
-          "fade a +5% gap (short)": "goes the other way: -22.6 bps/session for that side (t = -5.22, n = 13,043)",
+          "fade a +5% gap (short)": "goes the other way: -22.8 bps/session for that side (t = -5.27, n = 13,066)",
           "fade a -5% gap (long)": "goes the other way: -43.1 bps/session for that side (t = -8.32, n = 12,249)",
-          "day-two fade after a +10% day (short)": "supported: +12.1 bps/session for that side, clears 4 bps costs (t = 2.18, n = 7,736)",
-          "day-two bounce after a -10% day (long)": "supported: +69.2 bps/session for that side, clears 4 bps costs (t = 9.0, n = 6,229)",
-          "oversold bounce after a -15% three-day drop (long)": "supported: +33.4 bps/session for that side, clears 4 bps costs (t = 4.96, n = 8,482)",
-          "20-day momentum top decile (long)": "positive but inside costs (+1.8 bps vs 4 bps, t = 3.77, n = 232,189)",
-          "20-day momentum bottom decile (short)": "goes the other way: -2.6 bps/session for that side (t = -5.15, n = 232,413)"
+          "day-two fade after a +10% day (short)": "supported: +11.6 bps/session for that side, clears 4 bps costs (t = 2.09, n = 7,748)",
+          "day-two bounce after a -10% day (long)": "supported: +69.3 bps/session for that side, clears 4 bps costs (t = 9.01, n = 6,230)",
+          "oversold bounce after a -15% three-day drop (long)": "supported: +33.4 bps/session for that side, clears 4 bps costs (t = 4.96, n = 8,481)",
+          "20-day momentum top decile (long)": "positive but inside costs (+1.9 bps vs 4 bps, t = 3.9, n = 232,279)",
+          "20-day momentum bottom decile (short)": "goes the other way: -2.7 bps/session for that side (t = -5.26, n = 232,504)"
         }
       }
     },
     "gapmodel": {
       "ok": true,
-      "seconds": 102.8,
+      "seconds": 104.6,
       "info": {
-        "data_end_date": "2026-12-16",
-        "rows": 2278397,
+        "data_end_date": "2026-12-17",
+        "rows": 2279300,
         "gate_passes": true,
         "pooled": {
           "p0.60": {
-            "coverage": 0.0016,
-            "n": 2173,
-            "hit_rate": 0.6107,
-            "mean_bps": 62.3,
-            "longs": 1137,
-            "shorts": 1036
+            "coverage": 0.0006,
+            "n": 781,
+            "hit_rate": 0.6428,
+            "mean_bps": 81.6,
+            "longs": 444,
+            "shorts": 337
           },
           "topk": {
             "k": 5,
-            "days": 1496,
-            "long_hit_rate": 0.5683,
-            "short_hit_rate": 0.5588,
-            "long_bps": 20.0,
-            "short_bps": 22.0,
-            "ls_bps": 21.0
+            "days": 1497,
+            "long_hit_rate": 0.5749,
+            "short_hit_rate": 0.5638,
+            "long_bps": 22.0,
+            "short_bps": 25.3,
+            "ls_bps": 23.7
           },
-          "base_up_rate": 0.5035,
-          "accuracy_at_half": 0.5175,
-          "auc": 0.5245
+          "base_up_rate": 0.5037,
+          "accuracy_at_half": 0.5168,
+          "auc": 0.5236
         }
       }
     }
   },
   "ok": true,
-  "finished_at": "2026-12-18T02:21:37+00:00",
-  "data_end_date": "2026-12-17",
+  "finished_at": "2026-12-19T02:11:54+00:00",
+  "data_end_date": "2026-12-18",
   "models": {
     "oc": {
       "validation": {
         "days": 251,
-        "ic_mean": -0.00591,
-        "ic_std": 0.13026,
-        "icir": -0.0453,
-        "rank_ic_mean": -0.0023,
-        "rank_icir": -0.0205,
-        "ic_positive_days": 0.494,
+        "ic_mean": -0.00377,
+        "ic_std": 0.13097,
+        "icir": -0.0288,
+        "rank_ic_mean": -0.00136,
+        "rank_icir": -0.0115,
+        "ic_positive_days": 0.5219,
         "best_iteration": 2,
-        "train_l2": 0.9952076494712008,
-        "valid_l2": 1.0001947411200725
+        "train_l2": 0.9952248074321072,
+        "valid_l2": 1.0000963904978426
       },
       "best_iteration": 2
     },
     "cc": {
       "validation": {
         "days": 251,
-        "ic_mean": 0.02541,
-        "ic_std": 0.22538,
-        "icir": 0.1128,
-        "rank_ic_mean": 0.01614,
-        "rank_icir": 0.0832,
-        "ic_positive_days": 0.5737,
-        "best_iteration": 156,
-        "train_l2": 0.9936321208820664,
-        "valid_l2": 0.9983308913681327
+        "ic_mean": 0.02709,
+        "ic_std": 0.22483,
+        "icir": 0.1205,
+        "rank_ic_mean": 0.01784,
+        "rank_icir": 0.0919,
+        "ic_positive_days": 0.5697,
+        "best_iteration": 157,
+        "train_l2": 0.993600155485158,
+        "valid_l2": 0.9983016174830502
       },
-      "best_iteration": 156
+      "best_iteration": 157
     }
   }
 }
