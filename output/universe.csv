@@ -65,7 +65,6 @@ APP,AppLovin,Communication Services,SP500
 APPF,AppFolio,Information Technology,SP400
 APTV,Aptiv,Consumer Discretionary,SP500
 AR,Antero Resources,Energy,SP400
-ARE,Alexandria Real Estate Equities,Real Estate,SP500
 ARES,Ares Management,Financials,SP500
 ARMK,Aramark,Consumer Discretionary,SP400
 ARW,Arrow Electronics,Information Technology,SP400
@@ -496,6 +495,7 @@ LITE,Lumentum,Information Technology,SP500
 LIVN,LivaNova,Health Care,SP400
 LLY,Lilly (Eli),Health Care,SP500
 LMT,Lockheed Martin,Industrials,SP500
+LNG,Cheniere Energy,Energy,SP500
 LNT,Alliant Energy,Utilities,SP500
 LNTH,Lantheus Holdings,Health Care,SP400
 LOPE,Grand Canyon Education,Consumer Discretionary,SP400
@@ -538,7 +538,6 @@ MO,Altria,Consumer Staples,SP500
 MOG-A,Moog Inc.,Industrials,SP400
 MOH,Molina Healthcare,Health Care,SP400
 MORN,"Morningstar, Inc.",Financials,SP400
-MOS,Mosaic Company (The),Materials,SP500
 MP,MP Materials,Materials,SP400
 MPC,Marathon Petroleum,Energy,SP500
 MPWR,Monolithic Power Systems,Information Technology,SP500
@@ -695,7 +694,7 @@ RLI,RLI Corp.,Financials,SP400
 RMBS,Rambus,Information Technology,SP400
 RMD,ResMed,Health Care,SP500
 RNR,RenaissanceRe,Financials,SP400
-ROIV,Roivant Sciences,Health Care,SP400
+ROIV,Roivant Sciences,Health Care,SP500
 ROK,Rockwell Automation,Industrials,SP500
 ROL,"Rollins, Inc.",Industrials,SP500
 ROP,Roper Technologies,Information Technology,SP500
