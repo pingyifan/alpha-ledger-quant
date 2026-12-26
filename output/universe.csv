@@ -504,6 +504,7 @@ LPX,Louisiana-Pacific,Industrials,SP400
 LRCX,Lam Research,Information Technology,SP500
 LSCC,Lattice Semiconductor,Information Technology,SP400
 LSTR,Landstar System,Industrials,SP400
+LTH,"Life Time, Inc.",Consumer Discretionary,SP400
 LULU,Lululemon Athletica,Consumer Discretionary,SP500
 LUV,Southwest Airlines,Industrials,SP500
 LVS,Las Vegas Sands,Consumer Discretionary,SP500
@@ -777,6 +778,7 @@ TER,Teradyne,Information Technology,SP500
 TEX,Terex,Industrials,SP400
 TFC,Truist Financial,Financials,SP500
 TGT,Target Corporation,Consumer Staples,SP500
+TGTX,TG Therapeutics,Health Care,SP400
 THC,Tenet Health,Health Care,SP400
 THG,Hanover Insurance,Financials,SP400
 THO,Thor Industries,Consumer Discretionary,SP400
@@ -869,7 +871,6 @@ WEX,WEX Inc.,Financials,SP400
 WFC,Wells Fargo,Financials,SP500
 WFRD,Weatherford International,Energy,SP400
 WH,Wyndham Hotels & Resorts,Consumer Discretionary,SP400
-WHR,Whirlpool Corporation,Consumer Discretionary,SP400
 WING,Wingstop,Consumer Discretionary,SP400
 WLK,Westlake Corporation,Materials,SP400
 WM,Waste Management,Industrials,SP500

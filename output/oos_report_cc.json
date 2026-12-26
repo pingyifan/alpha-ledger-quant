@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:08:10+00:00",
+  "generated_at": "2026-12-26T03:03:48+00:00",
   "window": {
     "start": "2025-12-22",
     "end": "2026-12-22",
@@ -7,69 +7,69 @@
   },
   "cost_round_trip": 0.0004,
   "signal": {
-    "ic_mean": 0.02404,
-    "icir": 0.1083,
-    "rank_ic_mean": 0.0147,
-    "rank_icir": 0.0769,
-    "ic_positive_days": 0.5635
+    "ic_mean": 0.02536,
+    "icir": 0.1129,
+    "rank_ic_mean": 0.01697,
+    "rank_icir": 0.0873,
+    "ic_positive_days": 0.5714
   },
   "name_day_hit_rates": {
-    "top5_long_hit_rate": 0.5127,
-    "bottom5_short_hit_rate": 0.4992,
-    "top_decile_long_hit_rate": 0.5092,
-    "bottom_decile_short_hit_rate": 0.4943,
-    "universe_up_share": 0.5061
+    "top5_long_hit_rate": 0.5214,
+    "bottom5_short_hit_rate": 0.4937,
+    "top_decile_long_hit_rate": 0.5054,
+    "bottom_decile_short_hit_rate": 0.4935,
+    "universe_up_share": 0.5062
   },
   "simulations_net_of_costs": {
     "decile_long_short": {
       "days": 252,
-      "mean_daily_bps": 2.7,
-      "annualized_return": 0.0705,
-      "sharpe": 0.401,
-      "hit_rate_days": 0.5159,
-      "max_drawdown": -0.1623,
-      "t_stat": 0.4,
-      "total_return": 0.0553
+      "mean_daily_bps": 2.1,
+      "annualized_return": 0.0543,
+      "sharpe": 0.308,
+      "hit_rate_days": 0.5119,
+      "max_drawdown": -0.1578,
+      "t_stat": 0.31,
+      "total_return": 0.0389
     },
     "decile_long_only": {
       "days": 252,
-      "mean_daily_bps": 12.12,
-      "annualized_return": 0.357,
-      "sharpe": 0.887,
+      "mean_daily_bps": 10.83,
+      "annualized_return": 0.3136,
+      "sharpe": 0.788,
       "hit_rate_days": 0.5437,
-      "max_drawdown": -0.2607,
-      "t_stat": 0.89,
-      "total_return": 0.2793
+      "max_drawdown": -0.2598,
+      "t_stat": 0.79,
+      "total_return": 0.2376
     },
     "top5_long_only": {
       "days": 252,
-      "mean_daily_bps": 36.35,
-      "annualized_return": 1.4953,
-      "sharpe": 1.446,
-      "hit_rate_days": 0.5198,
-      "max_drawdown": -0.3443,
-      "t_stat": 1.45,
-      "total_return": 1.0466
+      "mean_daily_bps": 38.95,
+      "annualized_return": 1.6633,
+      "sharpe": 1.503,
+      "hit_rate_days": 0.5317,
+      "max_drawdown": -0.3847,
+      "t_stat": 1.5,
+      "total_return": 1.1578
     },
     "top5_long_bottom5_short": {
       "days": 252,
-      "mean_daily_bps": 17.63,
-      "annualized_return": 0.5589,
-      "sharpe": 1.375,
-      "hit_rate_days": 0.5437,
-      "max_drawdown": -0.1871,
-      "t_stat": 1.38,
-      "total_return": 0.4802
+      "mean_daily_bps": 16.04,
+      "annualized_return": 0.4978,
+      "sharpe": 1.257,
+      "hit_rate_days": 0.5595,
+      "max_drawdown": -0.1894,
+      "t_stat": 1.26,
+      "total_return": 0.4231
     },
     "universe_equal_weight_long": {
       "days": 252,
-      "mean_daily_bps": 1.93,
-      "annualized_return": 0.0499,
-      "sharpe": 0.34,
-      "hit_rate_days": 0.5119,
-      "max_drawdown": -0.11,
-      "t_stat": 0.34,
-      "total_return": 0.0392
+      "mean_daily_bps": 2.03,
+      "annualized_return": 0.0526,
+      "sharpe": 0.359,
+      "hit_rate_days": 0.5159,
+      "max_drawdown": -0.109,
+      "t_stat": 0.36,
+      "total_return": 0.0419
     },
     "spy_same_horizon": {
       "days": 252,
@@ -83,25 +83,25 @@
     }
   },
   "monthly_decile_long_short_net": {
-    "2025-12": -0.0022,
-    "2026-01": -0.0018,
-    "2026-02": -0.0082,
-    "2026-03": 0.0157,
-    "2026-04": 0.0315,
-    "2026-05": 0.0638,
-    "2026-06": -0.0507,
-    "2026-07": 0.0073,
-    "2026-08": -0.0209,
-    "2026-09": 0.022,
-    "2026-10": -0.0506,
-    "2026-11": -0.0065,
-    "2026-12": 0.0621
+    "2025-12": -0.0029,
+    "2026-01": 0.0016,
+    "2026-02": -0.0124,
+    "2026-03": 0.0142,
+    "2026-04": 0.0324,
+    "2026-05": 0.0406,
+    "2026-06": -0.0531,
+    "2026-07": 0.0182,
+    "2026-08": -0.0129,
+    "2026-09": 0.0321,
+    "2026-10": -0.0739,
+    "2026-11": 0.0002,
+    "2026-12": 0.0626
   },
   "qlib_topk_backtest_close_to_close": {
     "strategy": "TopkDropout topk=30 n_drop=3, deal at close, 5+5 bps, benchmark SPY",
-    "excess_return_annualized": 0.3541,
-    "information_ratio": 0.991,
-    "max_drawdown": -0.2741,
+    "excess_return_annualized": 0.4605,
+    "information_ratio": 1.403,
+    "max_drawdown": -0.2145,
     "sessions": 252
   },
   "model_key": "cc",
