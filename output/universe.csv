@@ -458,7 +458,6 @@ JLL,Jones Lang LaSalle,Real Estate,SP400
 JNJ,Johnson & Johnson,Health Care,SP500
 JPM,JPMorgan Chase,Financials,SP500
 KBH,KB Home,Consumer Discretionary,SP400
-KBR,"KBR, Inc.",Industrials,SP400
 KD,Kyndryl,Information Technology,SP400
 KDP,Keurig Dr Pepper,Consumer Staples,SP500
 KEX,Kirby Corporation,Industrials,SP400
@@ -752,6 +751,7 @@ SR,Spire,Utilities,SP400
 SRE,Sempra,Utilities,SP500
 SSB,South State Bank,Financials,SP400
 SSD,Simpson Manufacturing,Industrials,SP400
+SSNC,SS&C Technologies,Industrials,SP400
 ST,Sensata Technologies,Industrials,SP400
 STAG,STAG Industrial,Real Estate,SP400
 STE,Steris,Health Care,SP500
