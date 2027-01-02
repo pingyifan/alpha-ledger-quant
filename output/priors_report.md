@@ -6,15 +6,15 @@
 
 | Prior | Verdict |
 |---|---|
-| long a stock that gapped up 2-5% (continuation) | no reliable edge (mean +1.9 bps, t = 1.52, n = 64,263) |
+| long a stock that gapped up 2-5% (continuation) | no reliable edge (mean +1.9 bps, t = 1.53, n = 64,267) |
 | long a stock that gapped up 5%+ (continuation) | supported: +22.9 bps/session for that side, clears 4 bps costs (t = 5.26, n = 13,089) |
-| short a stock that gapped down 2-5% (continuation) | goes the other way: -19.9 bps/session for that side (t = -14.83, n = 60,795) |
-| short a stock that gapped down 5%+ (continuation) | supported: +41.9 bps/session for that side, clears 4 bps costs (t = 8.1, n = 12,280) |
+| short a stock that gapped down 2-5% (continuation) | goes the other way: -19.9 bps/session for that side (t = -14.85, n = 60,798) |
+| short a stock that gapped down 5%+ (continuation) | supported: +42.0 bps/session for that side, clears 4 bps costs (t = 8.1, n = 12,276) |
 | fade a +5% gap (short) | goes the other way: -22.9 bps/session for that side (t = -5.26, n = 13,089) |
-| fade a -5% gap (long) | goes the other way: -41.9 bps/session for that side (t = -8.1, n = 12,280) |
-| day-two fade after a +10% day (short) | supported: +11.1 bps/session for that side, clears 4 bps costs (t = 2.01, n = 7,809) |
-| day-two bounce after a -10% day (long) | supported: +69.2 bps/session for that side, clears 4 bps costs (t = 9.01, n = 6,242) |
-| oversold bounce after a -15% three-day drop (long) | supported: +34.1 bps/session for that side, clears 4 bps costs (t = 5.07, n = 8,509) |
+| fade a -5% gap (long) | goes the other way: -42.0 bps/session for that side (t = -8.1, n = 12,276) |
+| day-two fade after a +10% day (short) | supported: +11.0 bps/session for that side, clears 4 bps costs (t = 2.0, n = 7,808) |
+| day-two bounce after a -10% day (long) | supported: +69.2 bps/session for that side, clears 4 bps costs (t = 9.02, n = 6,244) |
+| oversold bounce after a -15% three-day drop (long) | supported: +34.0 bps/session for that side, clears 4 bps costs (t = 5.07, n = 8,508) |
 | 20-day momentum top decile (long) | positive but inside costs (+2.0 bps vs 4 bps, t = 4.23, n = 232,938) |
 | 20-day momentum bottom decile (short) | goes the other way: -2.8 bps/session for that side (t = -5.45, n = 233,179) |
 
@@ -22,42 +22,42 @@
 
 | Condition | Period | n | Mean OC (bps) | Median (bps) | Share up | Continuation | t |
 |---|---|---|---|---|---|---|---|
-| gap <= -5% | full | 12,280 | -41.9 | -36.4 | 46.5% | 53.3% | -8.1 |
-| -5% < gap <= -2% | full | 60,795 | +19.9 | +18.6 | 52.5% | 47.1% | 14.83 |
-| -2% < gap <= -1% | full | 150,677 | +9.7 | +13.2 | 52.7% | 46.8% | 16.07 |
-| -1% < gap <= -0.3% | full | 427,722 | +2.9 | +7.9 | 52.1% | 47.3% | 10.91 |
-| flat (|gap| < 0.3%) | full | 875,955 | -0.2 | +2.0 | 50.4% | 48.5% | -1.12 |
-| +0.3% <= gap < +1% | full | 541,033 | +0.2 | +0.0 | 49.6% | 49.6% | 0.76 |
-| +1% <= gap < +2% | full | 174,581 | +5.6 | +3.4 | 50.5% | 50.5% | 10.37 |
-| +2% <= gap < +5% | full | 64,263 | +1.9 | -5.3 | 49.0% | 49.0% | 1.52 |
-| gap >= +5% | full | 13,089 | +22.9 | -1.8 | 49.7% | 49.7% | 5.26 |
+| gap <= -5% | full | 12,276 | -42.0 | -36.5 | 46.5% | 53.3% | -8.1 |
+| -5% < gap <= -2% | full | 60,798 | +19.9 | +18.6 | 52.5% | 47.1% | 14.85 |
+| -2% < gap <= -1% | full | 150,667 | +9.6 | +13.2 | 52.7% | 46.8% | 16.05 |
+| -1% < gap <= -0.3% | full | 427,733 | +2.9 | +7.9 | 52.1% | 47.3% | 10.92 |
+| flat (|gap| < 0.3%) | full | 875,959 | -0.2 | +2.0 | 50.4% | 48.5% | -1.11 |
+| +0.3% <= gap < +1% | full | 541,035 | +0.2 | +0.0 | 49.6% | 49.6% | 0.76 |
+| +1% <= gap < +2% | full | 174,571 | +5.6 | +3.4 | 50.5% | 50.5% | 10.35 |
+| +2% <= gap < +5% | full | 64,267 | +1.9 | -5.3 | 49.0% | 49.0% | 1.53 |
+| gap >= +5% | full | 13,089 | +22.9 | -1.7 | 49.7% | 49.7% | 5.26 |
 | gap <= -5% | last_24m | 2,922 | -19.0 | -28.7 | 47.6% | 52.3% | -1.89 |
-| -5% < gap <= -2% | last_24m | 15,392 | +23.9 | +34.5 | 54.9% | 44.9% | 8.62 |
-| -2% < gap <= -1% | last_24m | 35,402 | +21.5 | +21.4 | 54.5% | 45.1% | 16.18 |
-| -1% < gap <= -0.3% | last_24m | 86,069 | +6.5 | +7.6 | 52.0% | 47.6% | 10.07 |
-| flat (|gap| < 0.3%) | last_24m | 150,473 | -0.4 | +0.0 | 49.7% | 48.4% | -0.92 |
-| +0.3% <= gap < +1% | last_24m | 100,235 | -2.9 | -4.5 | 48.4% | 48.4% | -5.13 |
-| +1% <= gap < +2% | last_24m | 40,029 | -2.9 | -7.3 | 48.2% | 48.2% | -2.54 |
-| +2% <= gap < +5% | last_24m | 16,361 | -25.3 | -27.1 | 45.7% | 45.7% | -10.28 |
+| -5% < gap <= -2% | last_24m | 15,393 | +23.9 | +34.6 | 54.9% | 44.9% | 8.62 |
+| -2% < gap <= -1% | last_24m | 35,399 | +21.4 | +21.4 | 54.5% | 45.1% | 16.16 |
+| -1% < gap <= -0.3% | last_24m | 86,069 | +6.5 | +7.6 | 52.0% | 47.6% | 10.09 |
+| flat (|gap| < 0.3%) | last_24m | 150,476 | -0.4 | +0.0 | 49.7% | 48.5% | -0.92 |
+| +0.3% <= gap < +1% | last_24m | 100,235 | -2.9 | -4.5 | 48.4% | 48.4% | -5.12 |
+| +1% <= gap < +2% | last_24m | 40,027 | -2.9 | -7.4 | 48.2% | 48.2% | -2.55 |
+| +2% <= gap < +5% | last_24m | 16,362 | -25.3 | -27.1 | 45.7% | 45.7% | -10.27 |
 | gap >= +5% | last_24m | 3,276 | -46.5 | -52.7 | 43.6% | 43.6% | -5.81 |
 | gap <= -5% | last_12m | 1,509 | +21.2 | +7.1 | 50.6% | 49.2% | 1.59 |
 | -5% < gap <= -2% | last_12m | 8,414 | +16.9 | +27.2 | 53.8% | 45.8% | 4.68 |
-| -2% < gap <= -1% | last_12m | 20,355 | +5.8 | +13.6 | 52.7% | 46.9% | 3.49 |
-| -1% < gap <= -0.3% | last_12m | 44,789 | +2.0 | +4.6 | 51.0% | 48.6% | 2.15 |
-| flat (|gap| < 0.3%) | last_12m | 65,622 | -3.7 | -3.4 | 48.7% | 48.5% | -5.39 |
+| -2% < gap <= -1% | last_12m | 20,353 | +5.7 | +13.6 | 52.7% | 46.9% | 3.47 |
+| -1% < gap <= -0.3% | last_12m | 44,790 | +2.0 | +4.6 | 51.0% | 48.6% | 2.18 |
+| flat (|gap| < 0.3%) | last_12m | 65,623 | -3.7 | -3.4 | 48.7% | 48.5% | -5.39 |
 | +0.3% <= gap < +1% | last_12m | 49,465 | -7.4 | -9.7 | 47.1% | 47.1% | -8.92 |
-| +1% <= gap < +2% | last_12m | 24,341 | -6.1 | -13.8 | 46.8% | 46.8% | -4.15 |
-| +2% <= gap < +5% | last_12m | 9,746 | +5.8 | -2.6 | 49.4% | 49.4% | 1.92 |
+| +1% <= gap < +2% | last_12m | 24,340 | -6.1 | -13.8 | 46.8% | 46.8% | -4.15 |
+| +2% <= gap < +5% | last_12m | 9,747 | +5.8 | -2.6 | 49.4% | 49.4% | 1.92 |
 | gap >= +5% | last_12m | 1,900 | -22.2 | -33.5 | 45.6% | 45.6% | -2.17 |
 
 ## 2. Day two after a big close-to-close move
 
 | Condition | Period | n | Mean OC (bps) | Median (bps) | Share up | Continuation | t |
 |---|---|---|---|---|---|---|---|
-| yesterday +10% or more | full | 7,809 | -11.1 | -15.2 | 48.0% | 48.0% | -2.01 |
-| yesterday +5% to +10% | full | 38,932 | +1.9 | +0.0 | 49.8% | 49.8% | 1.14 |
-| yesterday -5% to -10% | full | 36,853 | +19.7 | +15.5 | 52.1% | 47.6% | 10.46 |
-| yesterday -10% or worse | full | 6,242 | +69.2 | +41.7 | 53.9% | 45.8% | 9.01 |
+| yesterday +10% or more | full | 7,808 | -11.0 | -15.0 | 48.0% | 48.0% | -2.0 |
+| yesterday +5% to +10% | full | 38,932 | +1.9 | +0.0 | 49.7% | 49.7% | 1.14 |
+| yesterday -5% to -10% | full | 36,851 | +19.7 | +15.5 | 52.1% | 47.6% | 10.44 |
+| yesterday -10% or worse | full | 6,244 | +69.2 | +41.7 | 53.9% | 45.8% | 9.02 |
 | yesterday +10% or more | last_24m | 1,851 | -51.8 | -58.1 | 43.2% | 43.2% | -5.41 |
 | yesterday +5% to +10% | last_24m | 9,520 | +14.7 | +9.1 | 51.4% | 51.4% | 4.53 |
 | yesterday -5% to -10% | last_24m | 8,864 | +35.6 | +26.5 | 54.1% | 45.7% | 9.1 |
@@ -71,11 +71,11 @@
 
 | Condition | Period | n | Mean OC (bps) | Median (bps) | Share up | t |
 |---|---|---|---|---|---|---|
-| 3-day return <= -15% | full | 8,509 | +34.1 | +11.2 | 50.9% | 5.07 |
-| 3-day return -15% to -10% | full | 20,502 | +19.2 | +9.4 | 51.1% | 6.86 |
-| 3-day return >= +15% | full | 11,668 | +0.7 | -3.3 | 49.4% | 0.18 |
+| 3-day return <= -15% | full | 8,508 | +34.0 | +11.2 | 50.9% | 5.07 |
+| 3-day return -15% to -10% | full | 20,503 | +19.2 | +9.3 | 51.1% | 6.84 |
+| 3-day return >= +15% | full | 11,667 | +0.7 | -3.3 | 49.4% | 0.18 |
 | 3-day return <= -15% | last_24m | 2,123 | +9.7 | -7.4 | 49.0% | 0.85 |
-| 3-day return -15% to -10% | last_24m | 5,173 | +21.9 | +0.0 | 49.8% | 3.69 |
+| 3-day return -15% to -10% | last_24m | 5,172 | +21.9 | +0.0 | 49.9% | 3.69 |
 | 3-day return >= +15% | last_24m | 2,768 | +13.6 | +8.6 | 51.4% | 1.84 |
 | 3-day return <= -15% | last_12m | 964 | +29.0 | +10.8 | 50.8% | 2.08 |
 | 3-day return -15% to -10% | last_12m | 2,833 | -7.4 | -13.9 | 47.6% | -1.08 |
